@@ -12,11 +12,17 @@ A Streamlit app that turns natural-language questions into SQL queries. Upload a
 ## Run locally
 
 ```bash
-pip install -r re.txt
+pip install -r requirements.txt
 streamlit run test.py
 ```
 
 Enter the API key for the provider you choose in the app.
+
+## Deploy to Streamlit Community Cloud
+
+1. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
+2. Click **Create app**, pick this repository, branch `main`, and main file `test.py`.
+3. Click **Deploy**. API keys are entered in the app itself, so no secrets are needed.
 
 ## Tech stack
 

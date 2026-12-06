@@ -1,5 +1,0 @@
-streamlit
-openpyxl
-google-generativeai
-together
-langchain

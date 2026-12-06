@@ -1,5 +1,7 @@
 # SmartQuery AI: Text-to-SQL Generator
 
+![SmartQuery-AI start screen](docs/screenshot.png)
+
 A Streamlit app that turns natural-language questions into SQL queries. Upload an Excel file, and the app reads its column names so the model can write queries that match your table.
 
 ## Features
